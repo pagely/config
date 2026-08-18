@@ -37,6 +37,16 @@
     },
     "repositories": [
         {
+            "type": "composer",
+            "url": "https://gdartifactory1.jfrog.io/artifactory/api/composer/composer-virt/",
+            "exclude": [
+                "pagely/structure"
+            ]
+        },
+        {
+            "packagist.org": false
+        },
+        {
             "type": "vcs",
             "url": "https://github.com/pagely/structure.git"
         }
